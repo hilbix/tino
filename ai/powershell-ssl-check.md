@@ -1,8 +1,7 @@
 <https://search.brave.com/ask?q=ssl+check+powershell&conversation=09ca2ac4830467a1feb0c2f0fe9164103be2#04di6ObtBqm7uN52mVaIQlrngCRkZ-ho7PtHrmqmHzg>
 
 ----------
-> ssl check powershell
-===========
+# ssl check powershell
 -----------
 
 Mit PowerShell können Sie SSL/TLS-Zertifikate und Verbindungen lokal über das **Cert-Provider**-Modul oder remote über **System.Net**-Klassen prüfen.
@@ -55,8 +54,7 @@ Um zu prüfen, welche TLS-Versionen (z. B. TLS 1.2) von einem Server unterstütz
 
 
 -----------
-> geht Remote SSL-Verbindung und Zertifikat prüfen auch in einer einzigen zeile?
-===========
+# geht Remote SSL-Verbindung und Zertifikat prüfen auch in einer einzigen zeile?
 -----------
 
 Ja, hier ein One-Liner mit `HttpWebRequest` (einfachster Weg):
@@ -90,8 +88,7 @@ Das gibt direkt das `X509Certificate`-Objekt zurück – mit allen Eigenschaften
 
 
 -----------
-> Der server liefert 403 aber ein gültiges cert.  Wie kann ich den fehler ignorieren um nur das cert auszugeben?
-===========
+# Der server liefert 403 aber ein gültiges cert.  Wie kann ich den fehler ignorieren um nur das cert auszugeben?
 -----------
 
 Ja – das Zertifikat wird bereits beim **TLS-Handshake** ausgetauscht, also *bevor* der HTTP-Statuscode geprüft wird. Das `ServicePoint.Certificate` ist daher auch bei 403 bereits befüllt. Du musst nur die Exception von `GetResponse()` schlucken:
@@ -131,8 +128,7 @@ $r=[Net.HttpWebRequest]::Create("https://example.com"); try{$r.GetResponse()}cat
 
 
 -----------
-> notafter-get-date wirft einen fehler, wie lautet der korrekte aufruf
-===========
+# notafter-get-date wirft einen fehler, wie lautet der korrekte aufruf
 -----------
 
 Der Fehler kommt fast sicher daher, dass **`$c` ist `$null`** – das Zertifikat wurde nicht abgerufen (z. B. PS7-Problem oder Verbindung fehlgeschlagen). `$null.NotAfter` ist `$null`, und `$null - (Get-Date)` wirft dann:
@@ -175,8 +171,7 @@ Der Cast `[datetime]$c.NotAfter` ist in der Praxis redundant, schadet aber nicht
 
 
 -----------
-> $c.NotAfter ist leer.  Es gibt aber ein Not-After im cert.  Wie lautet er richtige tag?
-===========
+# $c.NotAfter ist leer.  Es gibt aber ein Not-After im cert.  Wie lautet er richtige tag?
 -----------
 
 Der Property-Name `NotAfter` ist korrekt – das Problem ist, dass **`$c` selbst `$null` ist**. In **PowerShell 7+** gibt `$r.ServicePoint.Certificate` **immer `$null`** zurück, da `ServicePoint` in .NET Core nur unvollständig portiert wurde. Das ist dokumentiert:
@@ -218,8 +213,7 @@ Falls du auf **PS 5.1** bist und `$c.NotAfter` trotzdem leer ist: Dann ist `$c` 
 
 
 -----------
-> $c ist nicht null, da Subject usw. vorhanden sind
-===========
+# $c ist nicht null, da Subject usw. vorhanden sind
 -----------
 
 Das Problem: `SslStream.RemoteCertificate` liefert die Legacy-Klasse `X509Certificate` – und die popult in .NET Core / PS7 **nicht alle Properties** zuverlässig (Subject ja, NotAfter nein). Der Fix ist ein Cast auf `X509Certificate2`:
@@ -252,8 +246,7 @@ Der entscheidende Unterschied:
 
 
 -----------
-> Auch im X509Certificate2 ist NotAfter leer.
-===========
+# Auch im X509Certificate2 ist NotAfter leer.
 -----------
 
 Das Problem: Der `X509Certificate2`-Konstruktor, der ein `X509Certificate`-Objekt nimmt, verpackt in .NET Core den Wrapper nur **ohne vollständiges Neu-Parsen** aller Felder. Der Fix ist, die **rohen DER-Bytes** zu extrahieren und daraus ein neues `X509Certificate2` zu bauen:
@@ -286,8 +279,7 @@ Der entscheidende Unterschied:
 
 
 -----------
-> kann ich das alles in eine funktion verpacken, die ich bequem nur mit dem Servernamen aufrufen kann?
-===========
+# kann ich das alles in eine funktion verpacken, die ich bequem nur mit dem Servernamen aufrufen kann?
 -----------
 
 ```powershell
@@ -360,8 +352,7 @@ In die `$PROFILE` (`notepad $PROFILE`) packen und es steht in jeder PowerShell-S
 
 
 -----------
-> Ich bekomme den Fehler $Host kann nicht überschrieben werden
-===========
+# Ich bekomme den Fehler $Host kann nicht überschrieben werden
 -----------
 
 `$Host` ist eine **automatische Variable** in PowerShell (verweist auf das Host-Objekt) und kann nicht als Parametername verwendet werden.
@@ -411,8 +402,7 @@ Andere reservierte Variablennamen, die du ebenfalls vermeiden solltest: `$Error`
 
 
 -----------
-> wie stelle ich die funktion so um, dass sie eine liste von computernamen annimmt und entsprechend zurückgibt
-===========
+# wie stelle ich die funktion so um, dass sie eine liste von computernamen annimmt und entsprechend zurückgibt
 -----------
 
 ```powershell
