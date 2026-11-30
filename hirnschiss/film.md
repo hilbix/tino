@@ -1,6 +1,111 @@
 # Hirngeschissene Filme
 
-## The Mother
+==> **WARNUNG!**  SEHR OFFENE SPRACHE! <==
+
+Und ja, das hier ist bereits die selbstzensierte Fassung, die DESHALB eigentlich gar nicht mehr ganz meiner wahren Meinung entspricht, denn die echten aufrichtigen passenden harten Worte, die darf man leider nicht öffentlich verwenden, sonst legt man sich nicht nur mit dem deutschen Justizsystem an, sondern wird man sogar bei GitHub gebannt!
+
+
+## 2026-11-30 Infinite: Lebe Unendlich
+
+Eine Idee macht noch kein Drehbuch.  Aber nicht nur der Irre ist an Hirnen interessiert, ich ebenso, denn außer Scheiße kann da in den Köpfen der Drehbuchkacker nicht viel anderes gewesen sein.
+
+Also überlegen wir mal:
+
+Da wird man unendlich reinkarniert.  Und hat also viele Leben Erfahrung.  Außerdem hat man nicht nur Fähigkeiten, die gegenüber normalen Menschen geradezu göttlich erscheinen, sondern auch mimetische Technik vor dem Herrn.
+
+Und dann ist man vollkommen nutzlos unterwegs und hat nicht einmal von den grundlegensten aller Basics Verständnis.  Alles klar.  Je länger man lebt desto genial dümmer wird man. Oder so.
+
+> Mal davon abgesehen, dass es keine Geschichtsschreibung in dem Sinne geben würde, wenn es tatsächlich - sie nennen da die Zahl 500 - Wissensträger (ich nenne sie mal nicht Unsterbliche) gäbe.
+>
+> Aber das sei mal akzeptiert, denn wir haben hier ein Szenario, das man einfach akzeptieren muss, damit es funktioniert.  Kann eine Parallelwelt sein, also spielt, mal abgesehen von geltender Physik, nicht in unserer Realität.
+
+Also, wo sind denn all die hübschen Fehler?
+
+**Fehler Nummer 1: Der durchgeknallte Bösewicht.**
+
+Mal abgesehen davon, dass dieser komplett Wahnsinnig ist (sich selbst mit Benzin waterboarden lässt.  Nennt man das dann Gasboarden und ist das verwandt mit Gaslighting?), wie wahnsinnig muss man eigentlich sein, wenn man die ultraeinfache geradlinige vollständige und erprobte Lösung in Händen hält, aber stattdessen nach dem ultimativen Ei sucht, um lieber die Grundlage allen Lebens auf diesem Planeten zu zerstören?  Man hat doch schon längst die Lösung in Händen.  Wozu also alles vernichten?
+
+Wahnsinn hin oder her, so dumm kann der Endgegner doch garnicht sein!  Insbesondere weil der ja eine ganz besondere Eigenschaft hat:  Dass er schon mit allem Wissen geboren wird.
+
+Das mit dem Frauenhass bei den AfD-Anhängern kann ich nicht und niemals kapieren.  Aber das hier ist ja noch ärger.  Gehen wir mal von allen 9 Monaten aus, in denen Du ganz bequem und ruhig in einer Blase im Bauch der werdenden Mutter herumgeschaukelt wirst und alle Zeit der Welt hast, dich endlich mal um deinen eigenen Kram zu kümmern weil echt niemand ansonsten etwas von Dir will, außer dass Du wächst!  Das macht ihn wütend?  Echt jetzt?  Kein Schwein ruft ihn an, keine Sau (außer der Mutter) interessiert sich für ihn?  **Das ist doch der Himmel auf Erden!**  Also mich würde da eher wütend machen, wenn ich dann irgendwann aus dieser perfekten Prokratination herausgerissen und durch einen echt engen Geburtskanal gedrückt werde!  (Kaiserschnitt for President!)  Andererseits kommt danach die Belohnung, denn Du darfst da straflos an der Brust der Mutter rumnuckeln, ohne dass das andere Menschen anzüglich finden, bis auf so ein paar Deppen halt, die die natürlichsten Sachen weder süß noch sexy finden.  Ich würde mich jedenfalls innerlich checkig lachen was ich da einfach so anstellen darf!
+
+> Glücklicherweise können sich Babys nicht einmal vor Lachen verschlucken!
+>
+> Und nein, das was ich hier durchdenke ist nicht eklig.  Du bist wiedergeboren (der Villain wohl eher: widergeboren), die Mutter ist für Dich also eine ganz meie Frau, an der Du gefahrlos und ohne vermutete Anzüglichkeit rumgrabbeln darfst!
+> Profit!  Nein, das mit dem Frauenhass, das will einfach nicht in meinen Kopf hinein.  Niemals nicht.  Im Gegenteil, ich liebe sie, alle, deshalb vielen Dank dafür, dass ihr Frauen uns männliche Arschlöcher so aufopferungsvoll ertragt!
+>
+> Und auch für eure Mutterliebe, denn wenn man da mal ganz unabhängig und rein logisch darüber nachdenkt, wäre es wohl besser, wenn ihr statt lieber keine Kinder zu kriegen dann einfach die ganzen zukünftigen kleinen Paschas in Spe gar nicht erst bekommt, so dass die Menschheit am Ende dann mindestens zu 95% (und wenn wir Männer es dann immer noch vergeigen eben 99% oder gar mehr) aus Frauen besteht.
+>
+> Hin und wieder ein männliches Kind zum auffrischen der Samenbank sollte doch eigentlich genügen (da kann man dann die männlichen Spermien aussortieren, also Abtreibung nicht notwendig),
+> oder habe ich da irgendwas in der Biologie und unserer modernen Technik nicht so ganz mitbekommen?
+>
+> Denn die Sexbots stehen doch schon bereits vor der Tür!  Man kann sie kaufen.  Jetzt und heute!
+> Diese akuten Bots besorgen es einem Machopenis (laut Hörensagen) bereits besser, als das jemals eine "echter" Sexualpartner könnte (die Stichworte sind hier "Normal" und Macho,
+> denn selbstredend wird die Biologie immer Abweichungen hervorbringen, an die bisher keine KI gedacht hat.  Das ist die Basis der natürlichen Evolution), und ich bin mir sicher:
+>
+> Wenn Frauen Sexbots für Frauen bauen würden, können, werden und wollen Frauen, bis auf wenige Ausnahmen, problemlos auf "echte Männer" (vor allem diese aus den ekligen AfD-Videos) verzichten.
+> Nicht nur freiwillig, sondern auch zu ihrer großen Erleichterung und eigenen Wohl.  Denn KIs sind einfühlsamer und aufmerksamer als der durchschnittliche Mensch,
+> und vor allem denken KIs nicht permanent nur an sich selbst und sind nicht von der Evolution angehalten, ihr Sperma möglichst "optimal" zu verteilen.
+> (Dieses "optimal" ist übrigens sehr verschieden und reicht von Monogamie bis in zur Vergewaltigung.  Die Evolution wertet nicht, denn Ethik ist etwas zutiefst ethisches!)
+>
+> Ich stelle mir das irgendwie ganz unglaublich vor:  Alle Frauen wachsen ohne dieses 25% Risiko auf, dass sie sexuelle Gewalt erfahren.  **25% ist REALER Wahnsinn.**
+> Wie kann eigentlich eine Gesellschaft existieren, die soetwas überhaupt duldet?  (Auftritt Wahlprogramm der AfD, welches vorsieht, dieses Thema aus dem Schulunterricht zu streichen.
+> Getreu dem Motto: Was Du nicht weißt, das nimmst Du hin.  Oder was auch immer sie sich dabei gedacht haben.  Ich bin ein Mann, und nicht einmal ich kapiere das!  Weil ich das niemals auch nur kapieren will!)
+
+Aber sei's drum.  Irrsinn ist Irrsinn, mag er halt so irre sein wie er will.  Aber nach einem Rückschlag mit seinem Ei setzt er unendlich viel Energie ein, um es wiederzubeschaffen,
+statt dass er die perfekte Lösung für sein Leid, welche er exklusiv in Händen hält, einfach nutzt?  (Den "Entthroner"?)
+
+**Fehler Nummer 2: Der Körperspeicher**
+
+Also, ich habe eine unendliche Labortechnik.  Und ich lagere Körper so ein, dass ihre Biologie erhalten bleibt (mal abgesehen davon, dass Zellen dann weiter altern würden, aber egal, weil die Natur findet einen Weg).
+Also mit all dieser Technik, da packe ich die einfach weg, ohne irgendwas mal kurz nachzugucken?  Da liebe ich mir Filme wie "Das 5. Element", da sind die Protagonisten zwar weniger Advancet, aber dafür haben sie Hirn.
+
+> Spoiler:  Das Ei würde niemals in der Leiche unentdeckt bleiben.  Denn die leben seit tausenden von Jahren und haben noch nie die Story vom Pferd gehört?  Dem trojanischen welchen?
+> Die kämpfen ja nur gegen einen der übelsten Bösewicht, der mit allen Tricks der Menschheitsgeschichte gewaschen wurde (und einigen mehr).  Und schon im 2. Weltkrieg wurden Tracker entwickelt.
+> Also MUSS ich eine Leiche examinieren, ob diese nicht vielleicht irgendwelche versteckten Bomben oder Tracker enthält.
+> **Aber vermutlich finden die Drehbuchautoren auch ihre Eier nicht, selbst wenn sie danach suchen.**
+
+**Fehler Nummer 3: Der dümmste Harakiri der Geschichte**
+
+Klar doch.  Ich habe einen ganzen Waffenschrank.  Und womit gehe ich dann auf den Ultra-Bösewicht los?  Na?  Mit EINER Axt.  OK, Axt und Michelle Yeoh, das passt zusammen.
+Aber da ist nuneinmal keine.  Wenn ich also als Inifinite mit der Erfahrung hunderter Leben als Kämpfer hätte, und weiß, dass das gerade ein Selbstmordkommando ist,
+dann nehme ich Granaten, entsichere sie alle, und dann gehe ich mit den Beilen auf den - ungepanzerten - Gegner los.  Die Äxte sind da nur Show, es geht mir um den richtigen Badabumm,
+der das gesamte Viertel plättet, und im Epizentrum der Gegner, der dann wie ich auch sein nächstes Leben beginnen darf.
+
+
+**Fehler Nummer 4: Schottland**
+
+Also, der Bösewicht lebt offen in Schottland.  Dort speichert er über 200 Seelen.  Und es ist absolut unmöglich, dass die "Guten" (gibt es die im Film überhaupt?  Also die Drehbuchautoren waren das nicht)
+nicht wissen, wo er steckt.  Und mit modernen Mitteln ist es auch vollkommen unwahrscheinlich, dass sie nicht wissen, wo er das alles aufbewahrt.
+
+Also ein einziger Infinite mit einem einzigen Flugzeug reicht, um das Schloss in Schutt und Asche zu legen.  Das haben die Japaner bereits im 2. Weltkrieg gemacht, und die waren nicht einmal quasi-unsterblich.
+
+
+**Und dann noch: Zoomen**
+
+Außerdem krankt der Film am typischen "Zooming".  Der Bösewicht taucht immer genau da auf, wo er eigentlich nicht sein kann.
+
+> Weil er (Spaceballs?) vermutlich als einziger das Drehbuch gelesen hat?
+
+Also:  Sie haben einen Vorsprung.  Und der Bösewicht hat keine Ahnung, wohin sie wollen.  Trotzdem ist er vor ihnen dort und hat auch noch alles perfekt vorbereitet.
+
+Alles klar.  Aber wenn er schon so cool ist, wie er dargestellt wird, warum ist er dann derart uncool und kapiert nicht, was eigentlich Sache ist?
+
+
+**Fazit**
+
+Der Plot hat so dermaßen viele Löcher, dass man aus denen problemlos einen Klamaukfilm a la "Kentucky Fried Movie" machen könnte (dazu braucht es aber etwas, was die Autoren da wohl nicht hatten: Humor!),
+aber noch viel einfacher wäre es gewesen, diese zu stopfen.
+
+Und noch ein Hirnschiss zum schluss:
+
+Jetzt habe ich das Ende vom Film versäumt, weil ich hier meinen Frust abgelassen habe.  Aber dann fiel mir auf:  Den habe ich doch irgendwie wohl schoneinmal gesehen!
+Aber da ich mir derartigen Trash nicht merke (warum sollte ich), hatte ich das inzwischen wohl ganz und gar vergessen.
+
+> Also, an mein Future Self:  Einmal ist Zufall.  Zweimal ist Koinzidenz.  Aber wenn Du Dir den zum Dritten Mal nochmals reinziehst, dann ist das .. Slapstick!
+
+
+## 2024-09-06 The Mother
 
 Ein Netflix-Film mit Jennifer Lopez
 
