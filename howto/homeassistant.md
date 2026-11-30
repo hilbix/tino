@@ -32,6 +32,8 @@ So you must use public key authentication.
 
 ## Disable Marketplace
 
+See also: <https://github.com/hilbix/tino/blob/master/ai/homeassistant-1.md>
+
 Here is my way how to disable Marketplace in HA:
 
 ```bash
